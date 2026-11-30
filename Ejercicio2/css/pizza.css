@@ -1,0 +1,12 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+fieldset {
+    margin-bottom: 12px;
+}
+
+#resultado {
+    color: #2e7d32;
+}

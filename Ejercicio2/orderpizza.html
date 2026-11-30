@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <title>Ordenar Pizza</title>
+    <link rel="stylesheet" href="css/pizza.css">
+    <script src="js/pizza.js"></script>
+</head>
+
+<body>
+    <h1>Ordenar una Pizza</h1>
+    <form id="pizzaForm">
+        <fieldset>
+            <legend>Tamaño</legend>
+            <label><input type="radio" name="tamano" value="8" checked> Pequeña ($8)</label><br>
+            <label><input type="radio" name="tamano" value="12"> Mediana ($12)</label><br>
+            <label><input type="radio" name="tamano" value="16"> Grande ($16)</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Ingredientes extra ($1.50 c/u)</legend>
+            <label><input type="checkbox" name="ingrediente" value="1.5"> Queso extra</label><br>
+            <label><input type="checkbox" name="ingrediente" value="1.5"> Pepperoni</label><br>
+            <label><input type="checkbox" name="ingrediente" value="1.5"> Champiñones</label><br>
+            <label><input type="checkbox" name="ingrediente" value="1.5"> Aceitunas</label>
+        </fieldset>
+
+        <button type="button" id="calcular">Calcular total</button>
+        <button type="reset" id="limpiar">Limpiar</button>
+    </form>
+
+    <h2 id="resultado">Total: $0.00</h2>
+</body>
+
+</html>

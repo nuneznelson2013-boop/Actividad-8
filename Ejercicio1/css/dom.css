@@ -1,0 +1,20 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.highlighted {
+    background: #ffeb3b;
+    border: 2px solid #f44336;
+    padding: 4px;
+}
+
+.nav {
+    background: #f0f0f0;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+input[type="text"] {
+    width: 220px;
+}
