@@ -3,22 +3,48 @@
 
 <head>
     <meta charset="utf-8">
-    <title>Manipulación de nodos</title>
+    <title>Creación y eliminación de nodos</title>
     <link rel="stylesheet" href="css/nodos.css">
     <script src="js/nodos.js"></script>
 </head>
 
 <body>
-    <h1>Crear y eliminar párrafos</h1>
+    <div class="contenedor-rosa">
+        <h1>Creación y eliminación de nodos</h1>
 
-    <form id="formNodo">
-        <textarea id="texto" rows="3" cols="50" placeholder="Escribe el contenido del párrafo..."></textarea><br>
-        <button type="button" id="enviar">Enviar</button>
-    </form>
+        <div class="panel-gris">
+            <h3>Menú de opción del DOM</h3>
+            <p><strong>Introduzca texto:</strong></p>
+            <p class="texto-pequeno">Antes de poder utilizar sus funciones, DOM transforma internamente el archivo XML
+                original en una estructura más fácil de manejar formada por una jerarquía de nodos. De esta forma, DOM
+                transforma el código XML en una serie de nodos interconectados en forma de árbol.</p>
 
-    <div id="contenido" class="oculto">
-        <h2>Contenido agregado</h2>
-        <div id="parrafos"></div>
+            <form id="formNodo">
+                <p>
+                    <input type="radio" name="accion" value="agregar" checked> Añadir nodo &nbsp;
+                    <input type="radio" name="accion" value="eliminar"> Eliminar nodo &nbsp;
+                    <input type="radio" name="accion" value="insertar"> Insertar antes de un nodo
+                </p>
+                <p><strong>Párrafo numero:</strong> <input type="text" id="num" size="1"></p>
+                <p><button type="button" id="enviar">Enviar</button></p>
+            </form>
+        </div>
+
+        <div id="resultado" class="panel-gris" style="margin-top: 20px; border-color: #4b0082;"></div>
+
+        <div class="panel-texto-final">
+            <p>Antes de poder utilizar sus funciones, DOM transforma internamente el archivo XML original en una
+                estructura más fácil de manejar formada por una jerarquía de nodos. De esta forma, DOM transforma el
+                código XML en una serie de nodos interconectados en forma de árbol.</p>
+            <p>Cuando se definió el lenguaje XML, surgió la necesidad de procesar y manipular el contenido de los
+                archivos XML mediante los lenguajes de programación tradicionales. XML es un lenguaje sencillo de
+                escribir pero complejo para procesar y manipular de forma eficiente. Por este motivo, surgieron algunas
+                técnicas entre las que se encuentra DOM.</p>
+            <p>DOM o Document Object Model es un conjunto de utilidades específicamente diseñadas para manipular
+                documentos XML. Por extensión, DOM también se puede utilizar para manipular documentos XHTML y HTML.
+                Técnicamente, DOM es una API de funciones que se pueden utilizar para manipular las páginas XHTML de
+                forma rápida y eficiente.</p>
+        </div>
     </div>
 </body>
 

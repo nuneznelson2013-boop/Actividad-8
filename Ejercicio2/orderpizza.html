@@ -3,34 +3,35 @@
 
 <head>
     <meta charset="utf-8">
-    <title>Ordenar Pizza</title>
+    <title>Orden de Pizza</title>
     <link rel="stylesheet" href="css/pizza.css">
     <script src="js/pizza.js"></script>
 </head>
 
 <body>
-    <h1>Ordenar una Pizza</h1>
-    <form id="pizzaForm">
-        <fieldset>
-            <legend>Tamaño</legend>
-            <label><input type="radio" name="tamano" value="8" checked> Pequeña ($8)</label><br>
-            <label><input type="radio" name="tamano" value="12"> Mediana ($12)</label><br>
-            <label><input type="radio" name="tamano" value="16"> Grande ($16)</label>
-        </fieldset>
-
-        <fieldset>
-            <legend>Ingredientes extra ($1.50 c/u)</legend>
-            <label><input type="checkbox" name="ingrediente" value="1.5"> Queso extra</label><br>
-            <label><input type="checkbox" name="ingrediente" value="1.5"> Pepperoni</label><br>
-            <label><input type="checkbox" name="ingrediente" value="1.5"> Champiñones</label><br>
-            <label><input type="checkbox" name="ingrediente" value="1.5"> Aceitunas</label>
-        </fieldset>
-
-        <button type="button" id="calcular">Calcular total</button>
-        <button type="reset" id="limpiar">Limpiar</button>
-    </form>
-
-    <h2 id="resultado">Total: $0.00</h2>
+    <div class="contenedor">
+        <h1>ORDEN DE PIZZA</h1>
+        <div class="caja-formulario">
+            <h2>Tamaño e ingredientes</h2>
+            <form id="pizzaForm">
+                <p>Size:
+                    <label><input type="radio" name="tamano" value="8" checked> Pequeña</label>
+                    <label><input type="radio" name="tamano" value="12"> Mediana</label>
+                    <label><input type="radio" name="tamano" value="16"> Gigante</label>
+                </p>
+                <p>Ingredientes:
+                    <label><input type="checkbox" name="ingrediente" value="1"> Hongos</label>
+                    <label><input type="checkbox" name="ingrediente" value="1"> Cebolla</label>
+                    <label><input type="checkbox" name="ingrediente" value="1"> Aceitunas</label>
+                    <label><input type="checkbox" name="ingrediente" value="1"> Jamón</label>
+                    <label><input type="checkbox" name="ingrediente" value="1"> Pepperoni</label>
+                </p>
+                <p>Total: $ <input type="text" id="resultado" value="0.00" readonly
+                        style="width: 50px; border: 1px solid #999;"></p>
+                <button type="button" id="calcular">Submit</button>
+            </form>
+        </div>
+    </div>
 </body>
 
 </html>

@@ -2,26 +2,47 @@
 <html lang="es">
 
 <head>
-    <meta charset="utf-8">
+    <meta charset="utf-8" />
     <title>Constructor de formularios</title>
-    <link rel="stylesheet" href="css/formbuilder.css">
-    <script src="js/formbuilder.js"></script>
+    <link rel="stylesheet" href="css/form.css" />
+    <script src="js/form.js"></script>
 </head>
 
 <body>
-    <h1>Constructor de Formularios</h1>
+    <div class="main_content">
+        <div class="first">
+            <!-- Logo SVG idéntico al libro -->
+            <svg width="40" height="40" viewBox="0 0 40 40"
+                style="vertical-align: middle; margin-right: 10px; border-radius: 5px;">
+                <rect width="40" height="40" fill="#2a6099" />
+                <path d="M10,10 L30,10 L30,20 L20,30 L10,20 Z" fill="#fff" />
+                <text x="20" y="23" font-family="Arial" font-size="14" fill="#2a6099" text-anchor="middle"
+                    font-weight="bold">FM</text>
+            </svg>
+            <h1>Constructor de formularios</h1>
+        </div>
 
-    <div id="panel">
-        <button type="button" data-tipo="text">Texto</button>
-        <button type="button" data-tipo="password">Contraseña</button>
-        <button type="button" data-tipo="checkbox">Checkbox</button>
-        <button type="button" data-tipo="radio">Radio</button>
-        <button type="button" data-tipo="submit">Submit</button>
-        <button type="button" data-tipo="textarea">Textarea</button>
-        <button type="button" data-tipo="reset">Reset</button>
+        <div class="two">
+            <h4>Campos de formulario usados con<br>frecuencia</h4>
+            <button onclick="nameFunction()">Nombre</button>
+            <button onclick="emailFunction()">Correo</button>
+            <button onclick="contactFunction()">Contacto</button>
+            <button onclick="textareaFunction()">Comentario</button>
+            <button onclick="fileFunction()" id="btn-foto">Foto</button>
+            <button onclick="resetElements()">Restablecer</button>
+        </div>
+
+        <div class="three">
+            <h2>Formulario creado dinámicamente</h2>
+            <form action="#" id="mainform" method="get" name="mainform">
+                <span id="myForm"></span>
+                <p></p>
+                <div style="text-align: center; margin-top: 15px;">
+                    <input type="submit" value="Enviar" class="btn-enviar">
+                </div>
+            </form>
+        </div>
     </div>
-
-    <form id="formDinamico"></form>
 </body>
 
 </html>

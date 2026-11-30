@@ -1,10 +1,8 @@
 function iniciar() {
     document.getElementById("calcular").addEventListener("click", calcular, false);
-    document.getElementById("limpiar").addEventListener("click", limpiar, false);
+    document.getElementById("pizzaForm").addEventListener("change", calcular, false);
 }
-
 if (window.addEventListener) window.addEventListener("load", iniciar, false);
-else if (window.attachEvent) window.attachEvent("onload", iniciar);
 
 function calcular() {
     var total = 0;
@@ -14,11 +12,7 @@ function calcular() {
     }
     var ingredientes = document.getElementsByName("ingrediente");
     for (var j = 0; j < ingredientes.length; j++) {
-        if (ingredientes[j].checked) total += parseFloat(ingredientes[j].value);
+        if (ingredientes[j].checked) { total += parseFloat(ingredientes[j].value); }
     }
-    document.getElementById("resultado").innerHTML = "Total: $" + total.toFixed(2);
-}
-
-function limpiar() {
-    document.getElementById("resultado").innerHTML = "Total: $0.00";
+    document.getElementById("resultado").value = total.toFixed(2);
 }

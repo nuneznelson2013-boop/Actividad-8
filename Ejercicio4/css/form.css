@@ -1,0 +1,173 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #fff;
+    margin: 0;
+    padding: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.main_content {
+    width: 800px;
+    margin: 0 auto;
+    border: 1px solid #ccc;
+    background: #fff;
+    display: flex;
+    flex-wrap: wrap;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* HEADER */
+.first {
+    width: 100%;
+    background-color: #4da6d9;
+    /* Azul exacto */
+    padding: 8px 15px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #333;
+}
+
+.logo-container {
+    margin-right: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.first h1 {
+    margin: 0;
+    font-size: 34px;
+    font-family: Georgia, serif;
+    color: #1a4d75;
+    text-shadow: 1px 1px 0px #fff;
+    /* Sombra blanca del texto */
+    letter-spacing: -1px;
+}
+
+/* COLUMNA IZQUIERDA (Botones) */
+.two {
+    width: 35%;
+    padding: 15px 20px;
+    border-right: 1px solid #ddd;
+    background: #fff;
+}
+
+.two h4 {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.two button {
+    display: block;
+    width: 100%;
+    padding: 6px;
+    margin-bottom: 12px;
+    background: linear-gradient(to bottom, #fdfdfd, #d4d4d4);
+    /* Gradiente gris 3D */
+    border: 1px solid #a0a0a0;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 13px;
+    color: #333;
+    font-family: Arial, sans-serif;
+}
+
+.two button:hover {
+    background: #e0e0e0;
+}
+
+.two button:active {
+    background: #ccc;
+}
+
+#btn-foto {
+    border: 2px solid #2b7bb9;
+}
+
+/* Borde azul del botón Foto */
+
+/* COLUMNA DERECHA (Formulario) */
+.three {
+    width: 65%;
+    padding: 20px 30px;
+}
+
+.three h2 {
+    text-align: center;
+    color: #2b7bb9;
+    font-size: 18px;
+    margin-top: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#myForm {
+    display: flex;
+    flex-direction: column;
+}
+
+#myForm span {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+    width: 100%;
+    justify-content: center;
+    /* Centra las cajas */
+}
+
+/* Estilo exacto de las cajas verdes */
+#myForm input[type="text"],
+#myForm textarea {
+    width: 90%;
+    padding: 6px;
+    border: 2px solid #a3c48c;
+    /* Verde oliva */
+    border-radius: 3px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    outline: none;
+    color: #333;
+    background: #fdfdfd;
+}
+
+#myForm textarea {
+    resize: none;
+}
+
+#myForm input[type="file"] {
+    width: 90%;
+    border: 2px solid #a3c48c;
+    border-radius: 3px;
+    padding: 2px;
+    background: #fff;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+}
+
+.delete-icon {
+    margin-left: 8px;
+    cursor: pointer;
+    width: 16px;
+    height: 16px;
+}
+
+/* Botón Enviar */
+.btn-enviar {
+    background: linear-gradient(to bottom, #5bc0de, #2b7bb9);
+    color: white;
+    padding: 6px 30px;
+    border: 1px solid #1a4d75;
+    border-radius: 3px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 13px;
+    font-family: Arial, sans-serif;
+}
+
+.btn-enviar:hover {
+    background: #2b7bb9;
+}

@@ -1,20 +1,61 @@
 body {
-    font-family: Arial, sans-serif;
-    margin: 20px;
+    background-color: #f7e6f0;
+    font-family: Verdana, sans-serif;
 }
 
-.oculto {
-    display: none;
+.contenedor-rosa {
+    width: 800px;
+    margin: 20px auto;
 }
 
-#parrafos p {
-    background: #f9f9f9;
-    padding: 8px;
-    border-left: 4px solid #2196f3;
+h1 {
+    text-align: center;
+    color: #6b2d68;
+    font-size: 32px;
+    font-family: Georgia, serif;
+    text-shadow: 2px 2px 0 #fff;
 }
 
-.btn-eliminar,
-.btn-insertar {
-    margin-left: 6px;
+.panel-gris {
+    background: linear-gradient(#f9f9f9, #e0e0e0);
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 15px;
+    width: 80%;
+    margin: 0 auto;
+}
+
+h3 {
+    margin-top: 0;
+    font-size: 16px;
+    background: #a9a9a9;
+    color: #fff;
+    padding: 5px 15px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-left: 20px;
+}
+
+p {
+    font-size: 13px;
+    color: #333;
+}
+
+.texto-pequeno {
+    font-size: 11px;
+    font-style: italic;
+    background: #fff;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.panel-texto-final {
+    background: #f7e6f0;
+    border: 2px solid #6b2d68;
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 20px;
     font-size: 12px;
+    line-height: 1.5;
 }

@@ -1,39 +1,30 @@
 function iniciar() {
-    document.getElementById("enviar").addEventListener("click", agregar, false);
+    document.getElementById("enviar").addEventListener("click", procesar, false);
 }
-
 if (window.addEventListener) window.addEventListener("load", iniciar, false);
-else if (window.attachEvent) window.attachEvent("onload", iniciar);
 
-function agregar() {
-    var texto = document.getElementById("texto").value.trim();
-    if (texto === "") { alert("Escribe algo primero."); return; }
+function procesar() {
+    var accion = document.querySelector('input[name="accion"]:checked').value;
+    var num = document.getElementById("num").value;
+    var resultado = document.getElementById("resultado");
 
-    document.getElementById("contenido").className = "";
-    var contenedor = document.getElementById("parrafos");
-
-    var p = document.createElement("p");
-    p.appendChild(document.createTextNode(texto));
-
-    var btnEliminar = document.createElement("button");
-    btnEliminar.appendChild(document.createTextNode("Eliminar"));
-    btnEliminar.className = "btn-eliminar";
-    btnEliminar.addEventListener("click", function () {
-        contenedor.removeChild(p);
-    }, false);
-
-    var btnInsertar = document.createElement("button");
-    btnInsertar.appendChild(document.createTextNode("Insertar antes"));
-    btnInsertar.className = "btn-insertar";
-    btnInsertar.addEventListener("click", function () {
-        var nuevo = document.createElement("p");
-        nuevo.appendChild(document.createTextNode("(insertado) " + texto));
-        contenedor.insertBefore(nuevo, p);
-    }, false);
-
-    p.appendChild(btnInsertar);
-    p.appendChild(btnEliminar);
-    contenedor.appendChild(p);
-
-    document.getElementById("texto").value = "";
+    if (accion === "agregar") {
+        var p = document.createElement("p");
+        p.innerHTML = "<strong>Nodo " + (resultado.children.length + 1) + ":</strong> Este es un nuevo párrafo agregado.";
+        resultado.appendChild(p);
+    } else if (accion === "eliminar") {
+        if (num && resultado.children[num - 1]) {
+            resultado.removeChild(resultado.children[num - 1]);
+        } else {
+            alert("Número de nodo no válido.");
+        }
+    } else if (accion === "insertar") {
+        if (num && resultado.children[num - 1]) {
+            var p = document.createElement("p");
+            p.innerHTML = "<strong>Nodo insertado:</strong> Este párrafo se insertó antes.";
+            resultado.insertBefore(p, resultado.children[num - 1]);
+        } else {
+            alert("Número de nodo no válido.");
+        }
+    }
 }
